@@ -36,7 +36,7 @@ export const INSTAGRAM_LINK: SocialLink = {
 /** The maker's dev account, where PinchPop is promoted — the one the footer links to. */
 export const INSTAGRAM_DEV_LINK: SocialLink = {
   label: "Instagram (dev)",
-  href: "https://www.instagram.com/devkingcric/",
+  href: "https://www.instagram.com/devkingcodes/",
   path: INSTAGRAM_PATH,
 };
 export const X_LINK: SocialLink = {
