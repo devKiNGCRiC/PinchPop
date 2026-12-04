@@ -258,5 +258,5 @@ No license has been chosen yet, so all rights are reserved for now.
 Built by **Raj Roy**.
 
 - GitHub: [@devKiNGCRiC](https://github.com/devKiNGCRiC)
-- Instagram: [@devkingcric](https://www.instagram.com/devkingcric/)
+- Instagram: [@devkingcodes](https://www.instagram.com/devkingcodes/)
 - X: [@KiNGCRiC28](https://x.com/KiNGCRiC28)
